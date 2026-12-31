@@ -2,7 +2,9 @@
 
 Paste a messy email, receipt or set of notes and get JSON that passes a strict schema, or the exact reason it did not.
 
-**Live demo:** coming soon
+**[Open the live demo](https://leto-mbj.netlify.app)** (no account or API key needed)
+
+![Leto turning a receipt into checked fields, with the source text of one field selected](docs/screenshot.png)
 
 ## How it works
 

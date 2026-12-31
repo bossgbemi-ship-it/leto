@@ -97,8 +97,9 @@ export function App() {
           <OutputWorkbench run={run} busy={busy !== null} error={error} sourceEdited={run !== null && run.source !== text} onLocate={locate} />
         </div>
       </main>
-      <footer className="border-t bg-panel px-4 py-2.5 text-xs text-soft sm:px-6">
+      <footer className="flex gap-5 border-t bg-panel px-4 py-2.5 text-xs text-soft sm:px-6">
         <a href="https://madebyjoseph.com" className="hover:text-ink">Made by Joseph <span aria-hidden>♥</span></a>
+        <a href="https://github.com/bossgbemi-ship-it/leto" className="underline decoration-line underline-offset-4 hover:text-ink">See the code</a>
       </footer>
       <KeyDrawer
         open={drawer}
